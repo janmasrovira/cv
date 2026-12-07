@@ -1,5 +1,10 @@
 #import "@preview/scienceicons:0.1.0": orcid-icon
-#import "@preview/octique:0.1.0": *
+#import "@preview/octique:0.1.0": octique-svg
+
+#let contact-icon(name) = box(
+  baseline: 25%,
+  image(bytes(octique-svg(name)), width: 1em, height: 1em, alt: name),
+)
 
 #let resume(
   author: "",
@@ -86,26 +91,26 @@
       #{
         let items = (
           contact-item(phone),
-          contact-item(location, logo: octique-inline("location")),
+          contact-item(location, logo: contact-icon("location")),
           contact-item(
             email,
             link-type: "mailto:",
-            logo: octique-inline("mail"),
+            logo: contact-icon("mail"),
           ),
           contact-item(
             github,
             link-type: "https://",
-            logo: octique-inline("mark-github"),
+            logo: contact-icon("mark-github"),
           ),
           contact-item(
             linkedin,
             link-type: "https://",
-            logo: octique-inline("link"),
+            logo: contact-icon("link"),
           ),
           contact-item(
             personal-site,
             link-type: "https://",
-            logo: octique-inline("globe"),
+            logo: contact-icon("globe"),
           ),
           contact-item(
             orcid,
