@@ -27,7 +27,7 @@ I am a software developer with a Master’s in Computer Science and a
 Master’s in Mathematical Logic. My focus areas include compilers, functional
 programming, and proof assistants.
 
-Since 2026 I've been a compiler engineer at BLP, working in F\# on a typed
+Since 2026 I've been a compiler engineer at BLP, working in F\# and Lean on a typed
 DSL with code-generation backends. From 2021 to 2025 I was a compiler
 engineer and language designer at Heliax, working in Lean and Haskell.
 Previously (2020–2021) I did formal verification in Rocq/OCaml at Formal
@@ -36,10 +36,17 @@ developer for a nationwide sales app.
 
 == Professional History
 
-=== [2026 April - Current] BLP - Compiler Engineer, Language Designer - F\#
+=== [2026 April - Current] BLP - Compiler Engineer, Language Designer - Lean, F\#
 
 Designing and implementing a typed DSL used to specify data models and APIs from
 which production code is generated.
+
+I develop #link("https://github.com/jan-blp/lean-forms")[lean-forms], a flexible
+Lean framework for declaring complex, typed forms that run in the browser via
+WebAssembly.
+
+I lead a weekly seminar using Lean to teach dependent types and their
+applications in mainstream programming.
 
 === [2025 May - 2025 December] Heliax - Compiler Engineer, Language Designer - Lean
 
